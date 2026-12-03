@@ -13,7 +13,7 @@ if [[ ${PV} == 9999 ]]; then
 	EGIT_REPO_URI="https://github.com/omacom/omasnap.git"
 else
 	SRC_URI="https://github.com/omacom/omasnap/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
-	KEYWORDS="~amd64 ~arm64"
+	KEYWORDS="amd64 arm64"
 fi
 
 # omasnap: MIT; bundled Neucha, JetBrains Mono, Inter fonts: OFL-1.1;
