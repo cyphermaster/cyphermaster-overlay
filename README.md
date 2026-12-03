@@ -71,7 +71,7 @@ live ebuilds built from upstream git.
 ### media-gfx
 
 - [**omasnap**](media-gfx/omasnap) — Native Wayland screenshot and annotation overlay for Hyprland
-  - Versions: ~1.26.3, 9999
+  - Versions: ~1.26.3, ~1.27.0, 9999
   - Upstream: <https://github.com/omacom/omasnap>
 
 ### sys-power
